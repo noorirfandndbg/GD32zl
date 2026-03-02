@@ -1,0 +1,2326 @@
+Dependencies for Project 'LowSensor', Target 'LowSoner': (DO NOT MODIFY !)
+CompilerVersion: 6160000::V6.16::ARMCLANG
+F (..\Core\main.c)(0x69A59736)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/main.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\BSP\Inc\bsp_led.h)(0x69A568A1)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\BSP\Inc\bsp_power.h)(0x69A568A1)
+I (..\BSP\Inc\bsp_battery.h)(0x69A568A1)
+I (..\BSP\Inc\sensor_manager.h)(0x69A568A1)
+I (..\Task\Inc\app_event.h)(0x69A58324)
+F (..\Core\Src\board.c)(0x69A57EA3)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/board.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\Core\Inc\board.h)(0x699FD41C)
+I (..\System\Inc\sys_clock.h)(0x699FD41C)
+F (..\Task\Src\task_lora.c)(0x69A568A1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/task_lora.o -MD)
+I (..\Task\Inc\task_lora.h)(0x69A568A1)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Task\Inc\app_event.h)(0x69A58324)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\BSP\Inc\bsp_led.h)(0x69A568A1)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\Task\Src\task_power_mgr.c)(0x69A5898F)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/task_power_mgr.o -MD)
+I (..\Task\Inc\task_power_mgr.h)(0x69A568A1)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Task\Inc\task_sensor.h)(0x69A568A1)
+I (..\Task\Inc\task_lora.h)(0x69A568A1)
+I (..\Task\Inc\task_system.h)(0x69A568A1)
+I (..\Task\Inc\app_event.h)(0x69A58324)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\BSP\Inc\bsp_power.h)(0x69A568A1)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\BSP\Inc\bsp_led.h)(0x69A568A1)
+I (..\System\Inc\sys_clock.h)(0x699FD41C)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Task\Src\task_sensor.c)(0x69A568A1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/task_sensor.o -MD)
+I (..\Task\Inc\task_sensor.h)(0x69A568A1)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Task\Inc\app_event.h)(0x69A58324)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\BSP\Inc\bsp_power.h)(0x69A568A1)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\BSP\Inc\bsp_led.h)(0x69A568A1)
+F (..\Task\Src\task_system.c)(0x69A568A1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/task_system.o -MD)
+I (..\Task\Inc\task_system.h)(0x69A568A1)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Task\Inc\app_event.h)(0x69A58324)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\BSP\Inc\bsp_led.h)(0x69A568A1)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\BSP\Src\bsp_flash_param.c)(0x699FD41C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/bsp_flash_param.o -MD)
+I (..\BSP\Inc\bsp_flash_param.h)(0x699FD41C)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\System\Inc\sys_config.h)(0x699FD41C)
+I (..\HAL\inc\hal_flash.h)(0x699FB082)
+I (..\System\Inc\flash_map.h)(0x699FD41C)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+F (..\BSP\Src\bsp_led.c)(0x69A568A1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/bsp_led.o -MD)
+I (..\BSP\Inc\bsp_led.h)(0x69A568A1)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\BSP\Src\bsp_power.c)(0x69A568A1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/bsp_power.o -MD)
+I (..\BSP\Inc\bsp_power.h)(0x69A568A1)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\BSP\Src\bsp_battery.c)(0x69A568A1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/bsp_battery.o -MD)
+I (..\BSP\Inc\bsp_battery.h)(0x69A568A1)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\BSP\Src\sensor_manager.c)(0x69A568A1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/sensor_manager.o -MD)
+I (..\BSP\Inc\sensor_manager.h)(0x69A568A1)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+F (..\HAL\Platform\gd32l23x\hal_adc_gd32.c)(0x699FCF67)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_adc_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_adc.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_delay_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_delay_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_flash_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_flash_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\Platform\gd32l23x\hal_platform_defs.h)(0x699FBFD1)
+I (..\HAL\inc\hal_flash.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_gpio_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_gpio_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_gpio.h)(0x699FDA7A)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_i2c_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_i2c_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_i2c.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_platform_defs.h)(0x699FBFD1)()
+F (..\HAL\Platform\gd32l23x\hal_pwr_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_pwr_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_pwr.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_rtc_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_rtc_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_rtc.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_spi_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_spi_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_spi.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_timer_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_timer_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_timer.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_uart_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_uart_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_uart.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\HAL\Platform\gd32l23x\hal_wdg_gd32.c)(0x699FBFD1)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/hal_wdg_gd32.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\HAL\inc\hal_wdg.h)(0x699FB082)
+I (..\HAL\inc\hal_types.h)(0x699FD8ED)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdbool.h)(0x603507CA)
+F (..\Driver\Src\gd32l23x_adc.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_adc.o -MD)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_cau.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau.o -MD)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_cau_aes.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau_aes.o -MD)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+F (..\Driver\Src\gd32l23x_cau_des.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau_des.o -MD)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_cau_tdes.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau_tdes.o -MD)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_cmp.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cmp.o -MD)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_crc.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_crc.o -MD)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_ctc.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_ctc.o -MD)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_dac.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_dac.o -MD)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_dbg.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_dbg.o -MD)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_dma.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_dma.o -MD)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdlib.h)(0x603507D0)
+F (..\Driver\Src\gd32l23x_exti.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_exti.o -MD)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_fmc.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_fmc.o -MD)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_fwdgt.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_fwdgt.o -MD)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_gpio.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_gpio.o -MD)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_i2c.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_i2c.o -MD)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_lptimer.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_lptimer.o -MD)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_lpuart.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_lpuart.o -MD)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_misc.c)(0x61B1C9AE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_misc.o -MD)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_pmu.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_pmu.o -MD)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_rcu.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_rcu.o -MD)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_rtc.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_rtc.o -MD)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_slcd.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_slcd.o -MD)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_spi.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_spi.o -MD)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_syscfg.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_syscfg.o -MD)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_timer.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_timer.o -MD)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_trng.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_trng.o -MD)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_usart.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_usart.o -MD)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_vref.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_vref.o -MD)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+F (..\Driver\Src\gd32l23x_wwdgt.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_wwdgt.o -MD)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\System\Src\gd32l23x_it.c)(0x698BF3E2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_it.o -MD)
+I (..\System\Inc\gd32l23x_it.h)(0x619C8650)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\System\Inc\systick.h)(0x6242B435)
+F (..\System\Src\systick.c)(0x632D18B2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/systick.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\System\Inc\systick.h)(0x6242B435)
+F (..\System\Src\sys_clock.c)(0x69A5823C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/sys_clock.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+I (..\System\Inc\sys_clock.h)(0x699FD41C)
+F (..\CMSIS\system_gd32l23x.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/system_gd32l23x.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x699FE035)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x602A3B7E)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x603507C4)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\System\Inc\gd32l23x_libopt.h)(0x619C8650)
+I (..\Driver\inc\gd32l23x_adc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_crc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cau.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dac.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_dbg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_dma.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_exti.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fmc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_gpio.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_i2c.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_pmu.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rcu.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_ctc.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_rtc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_spi.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_timer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_usart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_misc.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_cmp.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_trng.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_slcd.h)(0x619C8643)
+I (..\Driver\inc\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Driver\inc\gd32l23x_vref.h)(0x619C8642)
+F (..\Startup\startup_gd32l23x.s)(0x619C8642)(--cpu=Cortex-M23 -g --pd "__MICROLIB SETA 1"-IC:\APP\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 536"--list .\listings\startup_gd32l23x.lst--xref -o .\objects\startup_gd32l23x.o--depend .\objects\startup_gd32l23x.d)
+F (..\Docs\01_系统架构设计.md)(0x699FBFD1)()
+F (..\Docs\02_IPC通信协议.md)(0x00000000)()
+F (..\Docs\03_CPU1_软件设计.md)(0x00000000)()
+F (..\Docs\04_CM_EtherCAT设计.md)(0x00000000)()
+F (..\Docs\05_BSP驱动说明.md)(0x00000000)()
+F (..\Docs\06_Board板卡层设计.md)(0x00000000)()
+F (..\Docs\07_目录结构说明.md)(0x00000000)()
+F (..\Docs\08_编码规范.md)(0x00000000)()
+F (..\Docs\09_可移植性分析报告.md)(0x00000000)()
+F (..\Docs\10_多芯片重构方案与差异文档.md)(0x00000000)()
+F (..\Docs\README.md)(0x698C3FB6)()
+F (..\Docs\已完成任务.md)(0x00000000)()
+F (..\Middlewares\rt-thread\libcpu\arm\cortex-m23\cpuport.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/cpuport.o -MD)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\clock.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/clock.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\components.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/components.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\cpu.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/cpu.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\device.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/device.o -MD)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\idle.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/idle.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\ipc.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/ipc.o -MD)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\irq.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/irq.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\kservice.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/kservice.o -MD)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\mem.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/mem.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\memheap.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/memheap.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\mempool.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/mempool.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\object.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/object.o -MD)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\scheduler.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/scheduler.o -MD)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\signal.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/signal.o -MD)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x603507D0)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\string.h)(0x603507D0)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\slab.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/slab.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\src\thread.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/thread.o -MD)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stddef.h)(0x603507D0)
+F (..\Middlewares\rt-thread\src\timer.c)(0x698BDB70)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-4 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../Core/Inc -I ../Task/Inc -I ../BSP/Inc -I ../HAL/inc -I ../CMSIS -I ../Library/Include -I ../Driver/inc -I ../System/Inc -I ../Middlewares/rt-thread/include -I ../Middlewares/rt-thread/bsp/_template -I ../Middlewares/rt-thread/components/finsh -I ../GD32L233CCT6资料/04.lora资料/PAN3029_Easy_Demo_v2.0/PAN3029_Easy_Demo_v2.0/Radio/inc-IC:/APP/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="536" -DUSE_STDPERIPH_DRIVER-o ./objects/timer.o -MD)
+I (..\Middlewares\rt-thread\include\rtthread.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)
+I (C:\APP\Keil_v5\ARM\ARMCLANG\include\stdarg.h)(0x603507D4)
+I (..\Middlewares\rt-thread\include\rtdebug.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtdef.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtservice.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rtm.h)(0x698BDB70)
+I (..\Middlewares\rt-thread\include\rthw.h)(0x698BDB70)
+F (..\Middlewares\rt-thread\libcpu\arm\cortex-m23\context_rvds.S)(0x698BDB70)(--cpu=Cortex-M23 -g --pd "__MICROLIB SETA 1"-IC:\APP\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 536"--list .\listings\context_rvds.lst--xref -o .\objects\context_rvds.o--depend .\objects\context_rvds.d)
+F (..\Middlewares\rt-thread\bsp\_template\rtconfig.h)(0x69A5823C)()
