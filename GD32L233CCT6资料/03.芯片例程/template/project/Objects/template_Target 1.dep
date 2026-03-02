@@ -1,0 +1,1300 @@
+Dependencies for Project 'template', Target 'Target 1': (DO NOT MODIFY !)
+F (..\CMSIS\system_gd32l23x.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/system_gd32l23x.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Startup\startup_gd32l23x.s)(0x619C8642)(--cpu=Cortex-M23 -g --pd "__MICROLIB SETA 1"-I.\RTE\_Target_1-ID:\Software\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 527"--list .\listings\startup_gd32l23x.lst--xref -o .\objects\startup_gd32l23x.o--depend .\objects\startup_gd32l23x.d)
+F (..\Library\Source\gd32l23x_adc.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_adc.o -MD)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_cau.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau.o -MD)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_cau_aes.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau_aes.o -MD)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\string.h)(0x5F36D0A4)
+F (..\Library\Source\gd32l23x_cau_des.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau_des.o -MD)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_cau_tdes.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cau_tdes.o -MD)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_cmp.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_cmp.o -MD)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_crc.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_crc.o -MD)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_ctc.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_ctc.o -MD)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_dac.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_dac.o -MD)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_dbg.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_dbg.o -MD)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_dma.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_dma.o -MD)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdlib.h)(0x5F36D0AE)
+F (..\Library\Source\gd32l23x_exti.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_exti.o -MD)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_fmc.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_fmc.o -MD)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_fwdgt.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_fwdgt.o -MD)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_gpio.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_gpio.o -MD)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_i2c.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_i2c.o -MD)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_lptimer.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_lptimer.o -MD)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_lpuart.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_lpuart.o -MD)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_misc.c)(0x61B1C9AE)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_misc.o -MD)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_pmu.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_pmu.o -MD)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_rcu.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_rcu.o -MD)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_rtc.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_rtc.o -MD)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_slcd.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_slcd.o -MD)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_spi.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_spi.o -MD)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_syscfg.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_syscfg.o -MD)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_timer.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_timer.o -MD)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_trng.c)(0x619C8642)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_trng.o -MD)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_usart.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_usart.o -MD)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_vref.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_vref.o -MD)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+F (..\Library\Source\gd32l23x_wwdgt.c)(0x619C8643)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_wwdgt.o -MD)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+F (..\User\gd32l23x_it.c)(0x632B042A)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/gd32l23x_it.o -MD)
+I (..\User\gd32l23x_it.h)(0x619C8650)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+I (..\User\systick.h)(0x619C8651)
+F (..\User\main.c)(0x632B046C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/main.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+I (..\User\systick.h)(0x619C8651)
+F (..\User\systick.c)(0x619C8651)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m23 -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-D__MICROLIB -gdwarf-3 -Oz -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I ../CMSIS -I ../Library/Include -I ../User-I./RTE/_Target_1-ID:/Software/Keil_v5/ARM/CMSIS/Include-D__UVISION_VERSION="527" -DUSE_STDPERIPH_DRIVER-o ./objects/systick.o -MD)
+I (..\CMSIS\gd32l23x.h)(0x619C8643)
+I (..\CMSIS\core_cm23.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\stdint.h)(0x5F36D0A8)
+I (..\CMSIS\cmsis_version.h)(0x5E8ED122)
+I (..\CMSIS\cmsis_compiler.h)(0x5E8306C2)
+I (..\CMSIS\cmsis_armclang.h)(0x5E8ED122)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_compat.h)(0x5EE12742)
+I (D:\Software\Keil_v5\ARM\ARMCLANG\include\arm_acle.h)(0x5F268738)
+I (..\CMSIS\system_gd32l23x.h)(0x619C8642)
+I (..\User\gd32l23x_libopt.h)(0x619C8650)
+I (..\Library\Include\gd32l23x_adc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_crc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cau.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dac.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_dbg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_dma.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_exti.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fmc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_gpio.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_syscfg.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_i2c.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_fwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_pmu.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rcu.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_ctc.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_rtc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_spi.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_timer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_usart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lpuart.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_wwdgt.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_misc.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_cmp.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_trng.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_slcd.h)(0x619C8643)
+I (..\Library\Include\gd32l23x_lptimer.h)(0x619C8642)
+I (..\Library\Include\gd32l23x_vref.h)(0x619C8642)
+I (..\User\systick.h)(0x619C8651)
